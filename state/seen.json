@@ -1,7 +1,7 @@
 {
   "sources": {
     "chiba-node-news": {
-      "last_ok": "2026-12-23T02:03:06.396324+00:00",
+      "last_ok": "2026-12-24T02:20:26.565157+00:00",
       "seen": [
         "173bf41fc65f5cbed1de",
         "0b92a2741066467b0326",
@@ -35,7 +35,7 @@
       "used_url": "https://rcjj-kanto.org/chiba/feed"
     },
     "ibaraki-block-news": {
-      "last_ok": "2026-12-23T02:03:12.727178+00:00",
+      "last_ok": "2026-12-24T02:20:31.857721+00:00",
       "seen": [
         "b0c4d111a4e3c159a0b2",
         "c182f779a84d26568ef3",
@@ -79,19 +79,19 @@
         "https://rcjj-ibaraki.com/2024/10/19/rcjj2025_centernode/",
         "https://rcjj-ibaraki.com/2024/10/19/rcjj2025_southnode/"
       ],
-      "last_ok": "2026-12-23T02:03:14.122564+00:00",
+      "last_ok": "2026-12-24T02:20:32.667585+00:00",
       "seen": [],
       "used_url": "https://rcjj-ibaraki.com/guidelines/"
     },
     "japan-docs": {
-      "last_ok": "2026-12-23T02:03:18.450762+00:00",
+      "last_ok": "2026-12-24T02:20:35.920381+00:00",
       "seen": [
         "0d4a93700486dfc44cc2"
       ],
       "used_url": "https://www.robocupjunior.jp/documentations.html"
     },
     "japan-rules": {
-      "last_ok": "2026-12-23T02:03:17.392850+00:00",
+      "last_ok": "2026-12-24T02:20:35.103399+00:00",
       "seen": [
         "6462ecb16394a7253f78",
         "7df9d960ebf495446af4"
@@ -99,7 +99,7 @@
       "used_url": "https://www.robocupjunior.jp/2027amagasaki_rule.html"
     },
     "japan-top": {
-      "last_ok": "2026-12-23T02:03:16.191479+00:00",
+      "last_ok": "2026-12-24T02:20:34.279575+00:00",
       "seen": [
         "4c44900c74d2c7e22f13",
         "5a2e460c3626177a80d9",
@@ -114,7 +114,7 @@
       "used_url": "https://www.robocupjunior.jp/"
     },
     "kanto-block-news": {
-      "last_ok": "2026-12-23T02:03:09.021973+00:00",
+      "last_ok": "2026-12-24T02:20:28.822585+00:00",
       "seen": [
         "d5e83f1df4116bc122ae",
         "5abdf02b163a9e8799f8",
@@ -133,12 +133,13 @@
         "a3c3ec0c2ba5b8cd21e9",
         "5b845bb88323aaf275bc",
         "4ed3316ec591717b4503",
-        "cb6a7863b7d26a1604fc"
+        "cb6a7863b7d26a1604fc",
+        "50ed1f50f7526a028494"
       ],
       "used_url": "https://rcjj-kanto.org/kanto/feed"
     },
     "kanto-info": {
-      "last_ok": "2026-12-23T02:03:10.205985+00:00",
+      "last_ok": "2026-12-24T02:20:29.708018+00:00",
       "seen": [
         "88342e3c712b8e117f86",
         "20e562ad9b6f4c0aa279",
@@ -209,7 +210,7 @@
         "https://rcjj-kanto.org/chiba2027/",
         "https://rcjj-kanto.org/tokyokanagawa2027/"
       ],
-      "last_ok": "2026-12-23T02:03:11.656446+00:00",
+      "last_ok": "2026-12-24T02:20:30.957611+00:00",
       "seen": [
         "30035eadb3f4a5bd13c8",
         "6da649e3b30003e8f11e",
@@ -226,14 +227,14 @@
       "used_url": "https://rcjj-kanto.org/rule/"
     },
     "rjc-junior": {
-      "last_ok": "2026-12-23T02:03:21.590382+00:00",
+      "last_ok": "2026-12-24T02:20:38.974326+00:00",
       "seen": [
         "f6c70ee7678c1f214021"
       ],
       "used_url": "https://www.robocup.or.jp/robocup-junior/"
     },
     "world-general-rules-commits": {
-      "last_ok": "2026-12-23T02:03:24.130660+00:00",
+      "last_ok": "2026-12-24T02:20:42.399160+00:00",
       "seen": [
         "b7600a02841580d2f23e",
         "7c73b0961cb443b2aef3",
@@ -252,15 +253,15 @@
     },
     "world-general-rules-page": {
       "content_hash": "f5e596422fe74b4790029e1e041b0a00cf0ad1ac7f0d4f3c8e1ec092f3c6848d",
-      "etag": "W/\"6b29eda6-46f0\"",
+      "etag": "W/\"6b2bccac-46f0\"",
       "known_links": [
         "https://junior.robocup.org/robocupjunior-general-rules/",
         "https://junior.forum.robocup.org/",
         "https://robocup-junior.github.io/general-rules/main/general-rules.pdf",
         "https://robocup-junior.github.io/general-rules/main/general-rules.html"
       ],
-      "last_modified": "Tue, 22 Dec 2026 03:25:26 GMT",
-      "last_ok": "2026-12-23T02:03:26.003899+00:00",
+      "last_modified": "Wed, 23 Dec 2026 13:29:16 GMT",
+      "last_ok": "2026-12-24T02:20:44.516950+00:00",
       "seen": [
         "ea81d503697b33fd1038",
         "c44f18d20581813371d5"
@@ -268,7 +269,7 @@
       "used_url": "https://junior.robocup.org/robocupjunior-general-rules/"
     },
     "world-news": {
-      "last_ok": "2026-12-23T02:03:22.431417+00:00",
+      "last_ok": "2026-12-24T02:20:40.041409+00:00",
       "seen": [
         "24643ffa19cdb403e56e",
         "3da7837aeefb40d0094a",
@@ -285,21 +286,20 @@
     },
     "world-onstage-page": {
       "content_hash": "5be8f0abd6065595c0b8673cccca37404f1182be8cd31bb7fe7cc7628a8bfc20",
-      "etag": "W/\"6b29eda6-8b03\"",
+      "etag": "W/\"6b2bccac-8ab2\"",
       "known_links": [
         "https://junior.robocup.org/onstage/",
-        "https://robocup-junior.github.io/onstage-rules/main/onstage_rules.html",
+        "https://www.youtube.com/@rcjonstage",
         "https://junior.forum.robocup.org/c/robocupjunior-onstage/7",
+        "https://robocup-junior.github.io/onstage-rules/main/onstage_rules.html",
         "https://robocup-junior.github.io/onstage-rules/main/onstage_rules.pdf",
         "https://robocup-junior.github.io/onstage-rules/master/scoresheets.pdf",
         "https://junior.robocup.org/robocupjunior-general-rules/",
-        "https://junior.forum.robocup.org/t/onstage-draft-rules-and-scoresheets-for-2025/4368",
         "https://robocup-junior.github.io/onstage-rules/main/onstage_entry_rules.html",
         "https://robocup-junior.github.io/onstage-rules/main/onstage_entry_rules.pdf",
         "https://drive.google.com/file/d/1Gn3mRMPNYsF8JYrdemEg_gMXf2S3XP3Q/view?usp=sharing",
         "https://robocup-junior.github.io/onstage/resources/teams/how_to_features.html",
         "https://robocup-junior.github.io/onstage",
-        "https://www.youtube.com/@rcjonstage",
         "https://junior.robocup.org/onstage-interview-preparation/",
         "https://junior.robocup.org/onstage-rules-supplementary-qa/",
         "https://junior.robocup.org/onstage-props/",
@@ -321,8 +321,8 @@
         "https://junior.forum.robocup.org/t/questions-about-wifi-communication-protocol/4658",
         "https://junior.forum.robocup.org/t/i-have-a-question-about-the-2024-robocup-competition-team-korea/4444"
       ],
-      "last_modified": "Tue, 22 Dec 2026 03:25:26 GMT",
-      "last_ok": "2026-12-23T02:03:25.648066+00:00",
+      "last_modified": "Wed, 23 Dec 2026 13:29:16 GMT",
+      "last_ok": "2026-12-24T02:20:44.087521+00:00",
       "seen": [
         "c96f9943cd510bfbaafc",
         "f20694565105d18c8e62",
@@ -333,7 +333,7 @@
       "used_url": "https://junior.robocup.org/onstage/"
     },
     "world-onstage-rules-commits": {
-      "last_ok": "2026-12-23T02:03:23.575554+00:00",
+      "last_ok": "2026-12-24T02:20:41.566838+00:00",
       "seen": [
         "73c6aa842e05f7c06a42",
         "3ee1cf57dd119a78879c",
@@ -349,15 +349,15 @@
       "used_url": "https://github.com/robocup-junior/onstage-rules/commits/main.atom"
     },
     "world-onstage-rules-releases": {
-      "last_ok": "2026-12-23T02:03:23.818219+00:00",
+      "last_ok": "2026-12-24T02:20:41.950998+00:00",
       "seen": [
         "ab1e62954624b517e717"
       ],
       "used_url": "https://github.com/robocup-junior/onstage-rules/releases.atom"
     },
     "world-soccer-page": {
-      "content_hash": "6c3d5865947657e3cf17785c92d36bc4f0454ecc8556fdd98bbe7b34e154fe44",
-      "etag": "W/\"6b29eda6-832d\"",
+      "content_hash": "9e87955f9ad79ade5c5c950f4ffd30e2639897930a129e6e5fa6610abcfd0548",
+      "etag": "W/\"6b2bccac-8344\"",
       "known_links": [
         "https://junior.robocup.org/soccer/",
         "https://robocup-junior.github.io/soccer-rules/master/rules.pdf",
@@ -389,20 +389,21 @@
         "https://junior.forum.robocup.org/t/2027-or-later-robot-size-changes-soccer-rules-2026-2027-2028/4886",
         "https://junior.forum.robocup.org/t/entry-1vs1-league-kicker-power-clarification-soccer-entry-rules-2026/4884"
       ],
-      "last_modified": "Tue, 22 Dec 2026 03:25:26 GMT",
-      "last_ok": "2026-12-23T02:03:24.957446+00:00",
+      "last_modified": "Wed, 23 Dec 2026 13:29:16 GMT",
+      "last_ok": "2026-12-24T02:20:43.230984+00:00",
       "seen": [
         "6a78964f8ac0241361ec",
         "3ebeecc53fe3b6cc9b24",
         "cdf5a866b86decee551d",
         "69603651aba5719d01e7",
         "3839273c07690e13be60",
-        "770a5d66b4bee81e89e7"
+        "770a5d66b4bee81e89e7",
+        "ab8736c05b1dfdb70f13"
       ],
       "used_url": "https://junior.robocup.org/soccer/"
     },
     "world-soccer-rules-commits": {
-      "last_ok": "2026-12-23T02:03:22.879820+00:00",
+      "last_ok": "2026-12-24T02:20:40.731825+00:00",
       "seen": [
         "b3af85ee2daa40a235f2",
         "c3230b8256f6505b3ead",
@@ -418,13 +419,13 @@
       "used_url": "https://github.com/robocup-junior/soccer-rules/commits/master.atom"
     },
     "world-soccer-rules-releases": {
-      "last_ok": "2026-12-23T02:03:23.195795+00:00",
+      "last_ok": "2026-12-24T02:20:41.079755+00:00",
       "seen": [
         "bac52a2179d42b3b9afa"
       ],
       "used_url": "https://github.com/robocup-junior/soccer-rules/releases.atom"
     }
   },
-  "updated_at": "2026-12-23T02:03:27.007939+00:00",
+  "updated_at": "2026-12-24T02:20:44.840399+00:00",
   "version": 1
 }
